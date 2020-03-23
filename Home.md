@@ -1,1 +1,3 @@
 Welcome to the covid19-foodmap wiki!
+
+Please see the sidebar to the right for the pages that are here...
