@@ -8,7 +8,8 @@ The Food Map Project is a map responding to organizer needs for a local mutual a
 
 ### What Technologies, Techniques & Frameworks Does It Use?
 * JQuery 3 is used to manage HTML DOM interactions (https://blog.jquery.com/)
-* Bootstrap 4 is the primary UI library (https://getbootstrap.com/docs/4.0/getting-started/introduction/). Additional UI libraries should not be used unless equivalent functionality does not exist within Bootstrap.
+* Bootstrap 4 is the primary UI library (https://getbootstrap.com/docs/4.0/getting-started/introduction/). 
+** Additional UI libraries should not be used unless equivalent functionality does not exist within Bootstrap.
 * HandlebarsJS is used for HTML templating (https://handlebarsjs.com/). All extensions methods for Handlebars must be placed in extensions/handlebarsHelpers
 * Select2 is used to add autocompletion and improved styling to selection inputs (https://select2.org/).
 * Asynchronous network operations should use JQuery's Deferred API (https://api.jquery.com/jQuery.Deferred/). Conceptually this API is rooted in the pattern of Promises https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises
