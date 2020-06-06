@@ -4,7 +4,9 @@ To get involved with this project, join our [#p-covid19](https://openmaine.slack
 
 ## What is the Food Map Project? 
 ### What Problem does it Solve?
-The Food Map Project is a map responding to organizer needs for a local mutual aid group, MainersTogether. Organizers are talking daily with people who need assistance getting groceries and accessing services. The existing maps and locations for food pantries and pickups are not up to date; we are working with them to create an easily searchable map that organizers and the public can access.
+In a nutshell the goal is to provide an easy and accurate tool for people in need to lookup where they can get food in this time of need. Some of the primary resources available now aren’t the easiest to navigate and don’t always have key information that would help plan a trip such as hours of operation. 
+
+The Food Map Project began as a response to the needs of a the local mutual aid group MainersTogether. Organizers speak daily with people who need assistance accessing food support and hunger relief services. The existing maps and locations for food pantries and pickups were not up to date; we are working with them to create an easily searchable map that organizers and the public can access. Are now collaborating with both MainersTogether and the Good Shepherd Food Bank on data collection and maintenance.
 
 ### What Technologies, Techniques & Frameworks Does It Use?
 * JQuery 3 is used to manage HTML DOM interactions (https://blog.jquery.com/)
