@@ -87,8 +87,15 @@ This file is responsible for:
 1. Google tracking initialization
 
 It should never contain:
-1. JavaScript beyond instantiating its controller
+1. JavaScript beyond instantiating its controller and Google tracking
 1. Inline CSS styles  
 
 
 ### PantryMapController
+A PantryMapController is the entry point to the program logic.
+It is responsible for: 
+1. Initializing a PantryDataService, PantryInputController, and DefaultMap
+1. Providing content for its DefaultMap's legend and map markers
+1. Using the PantryDataService to fetch API data
+1. Responding to requests from the PantryInputHandler to refresh results after user input
+1. Applying filters to the data 
