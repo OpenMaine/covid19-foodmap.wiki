@@ -5,11 +5,12 @@ You can report errors, omissions, and other suggestions for how to improve this 
 The current codebase does not yet strictly adhere to these guidelines, but we are working to change this! Also keep in mind that while style and pattern guidelines should be followed to the greatest extent possible there may be specific situations in which exceptions are warranted. If you think you've found an exception, please post to our Slack channel to start a discussion. 
 
 ## Tech Stack
-* JQuery 3 manages HTML DOM interactions (https://blog.jquery.com/)
-* Bootstrap 4 is the primary UI library (https://getbootstrap.com/docs/4.0/getting-started/introduction/). Additional UI libraries should not be used unless equivalent functionality does not exist within Bootstrap.
-* HandlebarsJS is used for HTML templating (https://handlebarsjs.com/). All extensions methods for Handlebars must be placed in extensions/handlebarsHelpers
-* Select2 adds autocompletion and improved styling to selection inputs (https://select2.org/).
-* Asynchronous network operations use JQuery's Deferred API (https://api.jquery.com/jQuery.Deferred/). Conceptually this API is rooted in the pattern of Promises https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises
+* [JQuery3](https://blog.jquery.com/) manages HTML DOM interactions 
+* [Leaflet](https://leafletjs.com/) should be used for mapping
+* [Bootstrap 4]((https://getbootstrap.com/docs/4.0/getting-started/introduction/) is the primary UI library. Additional UI libraries should not be used unless equivalent functionality does not exist within Bootstrap.
+* [HandlebarsJS](https://handlebarsjs.com/) is used for HTML templating. All helper methods for Handlebars must be placed in extensions/handlebarsHelpers
+* [Select2](https://select2.org/) adds autocompletion and improved styling to selection inputs.
+* Asynchronous network operations use [JQuery's Deferred API](https://api.jquery.com/jQuery.Deferred/). Conceptually this API is rooted in the pattern of [Promises](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises)
 * Python 3 is preferred for general scripting needs. Current uses include data scraping and one-time address geocoding 
 
 ## JavaScript Coding Conventions
