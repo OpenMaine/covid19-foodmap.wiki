@@ -1,5 +1,7 @@
 This page provides an overview of the tech stack, patterns, and coding coventions used by the Maine Food Map
 
+You can report errors, omissions, and other suggestions for how to improve this document to our [#p-covid19](https://openmaine.slack.com/archives/CVAJG3S8M) Slack channel. Need an invite to the Open Maine Slack? You can join [here](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4-j~WPnaNxVq43GDX~3Te4Hg). 
+
 ## Tech Stack
 * JQuery 3 is used to manage HTML DOM interactions (https://blog.jquery.com/)
 * Bootstrap 4 is the primary UI library (https://getbootstrap.com/docs/4.0/getting-started/introduction/). Additional UI libraries should not be used unless equivalent functionality does not exist within Bootstrap.
