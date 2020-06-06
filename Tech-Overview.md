@@ -62,7 +62,8 @@ export default class GeoPoint {
 ## Python Scripting Guidelines
 * Python 3 is strongly encouraged
 * [Requests](https://requests.readthedocs.io/en/master/) is the preferred HTTP library
-* [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) is recommended for basic HTML parsing needs during web scraping. If speed is a concern, or if you'd just rather not use BeautifulSoup4, then [lxml](https://lxml.de/) is a powerful html/xml parsing alternative. [Selenium](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4-j~WPnaNxVq43GDX~3Te4Hg) can be used for more complex DOM manipulation needs
+* [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) is recommended for basic HTML parsing needs during web scraping. If speed is a concern, or if you'd rather not use BeautifulSoup4, then [lxml](https://lxml.de/) is a powerful html/xml parsing alternative. 
+* [Selenium](https://selenium-python.readthedocs.io/) can be used for more complex DOM manipulation needs
 * Put all scripts in the project's 'scripts' directory
 
 ## Architectural Patterns
