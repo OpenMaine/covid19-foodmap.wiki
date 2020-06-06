@@ -7,6 +7,7 @@ The current codebase does not yet strictly adhere to these guidelines, but we ar
 ## Tech Stack
 * [JQuery3](https://blog.jquery.com/) manages HTML DOM interactions 
 * [Leaflet](https://leafletjs.com/) should be used for mapping
+* [MapBox](https://www.mapbox.com/) and [OpenStreetMap](https://www.openstreetmap.org) are the preferred basemap layer providers
 * [Bootstrap 4](https://getbootstrap.com/docs/4.0/getting-started/introduction/) is the primary UI library. Additional UI libraries should not be used unless equivalent functionality does not exist within Bootstrap.
 * [HandlebarsJS](https://handlebarsjs.com/) is used for HTML templating. All helper methods for Handlebars must be placed in extensions/handlebarsHelpers
 * [Select2](https://select2.org/) adds autocompletion and improved styling to selection inputs.
