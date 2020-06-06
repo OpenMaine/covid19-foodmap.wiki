@@ -4,7 +4,7 @@ You can report errors, omissions, and other suggestions for how to improve this 
 
 The current codebase does not yet strictly adhere to these guidelines, but we are working to change this! Also keep in mind that while style and pattern guidelines should be followed to the greatest extent possible there may be specific situations in which exceptions are warranted. If you think you've found an exception, please post to our Slack channel to start a discussion. 
 
-Contents
+#### Contents
 1. [Tech stack and libraries](#tech-stack)
 1. [JavaScript guidelines](#javascript-guidelines)
 1. [CSS guidelines](#css-guidelines)
