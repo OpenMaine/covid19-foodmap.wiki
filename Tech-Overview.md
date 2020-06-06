@@ -7,7 +7,7 @@ The current codebase does not yet strictly adhere to these guidelines, but we ar
 ## Tech Stack
 * [JQuery3](https://blog.jquery.com/) manages HTML DOM interactions 
 * [Leaflet](https://leafletjs.com/) should be used for mapping
-* [Bootstrap 4]((https://getbootstrap.com/docs/4.0/getting-started/introduction/) is the primary UI library. Additional UI libraries should not be used unless equivalent functionality does not exist within Bootstrap.
+* [Bootstrap 4](https://getbootstrap.com/docs/4.0/getting-started/introduction/) is the primary UI library. Additional UI libraries should not be used unless equivalent functionality does not exist within Bootstrap.
 * [HandlebarsJS](https://handlebarsjs.com/) is used for HTML templating. All helper methods for Handlebars must be placed in extensions/handlebarsHelpers
 * [Select2](https://select2.org/) adds autocompletion and improved styling to selection inputs.
 * Asynchronous network operations use [JQuery's Deferred API](https://api.jquery.com/jQuery.Deferred/). Conceptually this API is rooted in the pattern of [Promises](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises)
@@ -55,7 +55,7 @@ export default class GeoPoint {
 ## CSS Style Guidelines
 * Do not use inline styles. All styles must be in a dedicated stylesheet.
 * Each HTML page should have its own stylesheet. The shared stylesheet is only used for styles actively used by multiple HTML pages. 
-* CSS values that are applied to multiple selectors should be defined by custom properties (https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties). Custom properties are defined in the :root pseudo-element of the stylesheet.
+* CSS values that are applied to multiple selectors should be defined by [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties). Custom properties are defined in the :root pseudo-element of the stylesheet.
 * Classes and identifiers should use lowercase alphanumeric characters. Multi-word names are hyphen-separated.
 
 ## Scripting Guidelines
