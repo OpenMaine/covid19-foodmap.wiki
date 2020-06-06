@@ -20,3 +20,6 @@ This page provides an overview of the tech stack, patterns, and coding covention
 * Each HTML page should have its own stylesheet. The shared stylesheet is only used for styles actively used by multiple HTML pages. 
 * CSS values that are applied to multiple selectors should be defined by custom properties (https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties). Custom properties are defined in the :root pseudo-element of the stylesheet.
 * Classes and identifiers should use lowercase alphanumeric characters. Multi-word names are hyphen-separated.
+
+## Architectural Patterns
+Under construction...
