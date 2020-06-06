@@ -76,4 +76,5 @@ export default class GeoPoint {
 * Put all scripts in the project's 'scripts' directory
 
 ## Design Patterns
-Under construction...
+The following diagram is a high-level overview of the core structure of the map page.
+![Map design overview](https://github.com/OpenMaine/covid19-foodmap/blob/master/images/MapHighLevelOverview.PNG)
