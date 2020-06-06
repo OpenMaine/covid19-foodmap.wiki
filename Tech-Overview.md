@@ -35,7 +35,7 @@ export default class MyClass {
 
 * Always use the [ES6 syntax for class declarations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 
-* Use [JSDoc syntax](https://jsdoc.app/about-getting-started.html) to describe the purpose and parameters of all functions
+* Use [JSDoc](https://jsdoc.app/about-getting-started.html) to describe the purpose and parameters of all functions.
 ```javascript
 export default class GeoPoint {
   /**
