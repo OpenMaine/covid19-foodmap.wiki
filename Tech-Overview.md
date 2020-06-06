@@ -1,6 +1,6 @@
 This page provides an overview of the tech stack, patterns, and coding coventions used by the Maine Food Map
 
-You can report errors, omissions, and other suggestions for how to improve this document to our [#p-covid19](https://openmaine.slack.com/archives/CVAJG3S8M) Slack channel. Need an invite to the Open Maine Slack? You can join [here](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4-j~WPnaNxVq43GDX~3Te4Hg). 
+You can report errors, omissions, and other suggestions for how to improve this document to our [#p-covid19](https://openmaine.slack.com/archives/CVAJG3S8M) Slack channel. Need an invite to the Open Maine Slack? You can [join here](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4-j~WPnaNxVq43GDX~3Te4Hg). 
 
 The current codebase does not yet strictly adhere to these guidelines, but we are working to change this! Also keep in mind that while style and pattern guidelines should be followed to the greatest extent possible there may be specific situations in which exceptions are warranted. If you think you've found an exception, please post to our Slack channel to start a discussion. 
 
@@ -33,9 +33,9 @@ export default class MyClass {
 }
 ```
 
-* Always use the ES6 syntax for class declarations. For an overview please see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes. 
+* Always use the [ES6 syntax for class declarations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 
-* Use JSDoc syntax (https://jsdoc.app/about-getting-started.html) to describe the purpose and parameters of functions
+* Use [JSDoc syntax](https://jsdoc.app/about-getting-started.html) to describe the purpose and parameters of all functions
 ```javascript
 export default class GeoPoint {
   /**
