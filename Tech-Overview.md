@@ -59,7 +59,7 @@ export default class GeoPoint {
 * CSS values that are applied to multiple selectors should be defined by [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties). Custom properties are defined in the :root pseudo-element of the stylesheet.
 * Classes and identifiers should use lowercase alphanumeric characters. Multi-word names are hyphen-separated.
 
-## Scripting Guidelines
+## Python Scripting Guidelines
 * Python 3 is strongly encouraged
 * [Requests](https://requests.readthedocs.io/en/master/) is the preferred HTTP library
 * [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) is recommended for basic HTML parsing needs during web scraping. If speed is a concern, or if you'd just rather not use BeautifulSoup4, then [lxml](https://lxml.de/) is a powerful html/xml parsing alternative. [Selenium](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4-j~WPnaNxVq43GDX~3Te4Hg) can be used for more complex DOM manipulation needs
