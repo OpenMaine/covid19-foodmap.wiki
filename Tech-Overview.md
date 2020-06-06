@@ -12,7 +12,7 @@ You can report errors, omissions, and other suggestions for how to improve this 
 ## JavaScript Coding Conventions
 * Variable and file names are camelCased
 ```javascript
-// Correctly variable declaration style
+// Correct variable name style
 const goodStyle = 1; 
 
 // Incorrect naming styles
@@ -20,10 +20,32 @@ const badstyle = 2;
 const bad_style = 3;
 const BadStyle2 = 4;
 ```
-* Class names are PascalCased
-* Only one class should be declared per file
-* Use descriptive variable names. An array containing food pantry data would be better named 'foodPantryData' than 'data'. Don't worry about long names - capturing the intent of a variable is the focus.
+
+* Classes should use PascalCase naming and be declared in a dedicated file in which they are default exported
+```javascript
+export default class MyClass {
+  // class definition goes here.
+}
+```
+
 * Always use the ES6 syntax for class declarations. For an overview please see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes. 
+
+* Use JSDoc syntax (https://jsdoc.app/about-getting-started.html) to describe the purpose and parameters of functions
+```javascript
+export default class GeoPoint {
+  /**
+   * Create a new GeoPoint using a longitude and latitude coordinates
+   * @param {number} latitude - the latitude of the geopoint
+   * @param {number} longitude - the longitude of the geopoint
+   */
+  constructor(latitude, longitude) {
+      this.latitude = latitude;
+      this.longitude = longitude;
+  }
+}
+```
+* Use descriptive variable names. An array containing food pantry data would be better named 'foodPantryData' than 'data'. Don't worry about long names - capturing the intent of a variable is the focus.
+
 * Class methods and variables that begin with an underscore (i.e. _setLegend, _dataService) are private and should only be used within their declaring class. All other methods and variables are public.
 
 ## CSS Style Guidelines
