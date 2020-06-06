@@ -53,6 +53,8 @@ export default class GeoPoint {
 
 * Class methods and variables that begin with an underscore (i.e. _setLegend, _dataService) are private and should only be used within their declaring class. Always mark variables and methods as private unless they actually need to be accessed outside of the class. 
 
+* Generally follow the [W3C JavaScript best practices](https://www.w3.org/wiki/JavaScript_best_practices)
+
 ## CSS Style Guidelines
 * Do not use inline styles. All styles must be in a dedicated stylesheet.
 * Each HTML page should have its own stylesheet. The shared stylesheet is only used for styles actively used by multiple HTML pages. 
