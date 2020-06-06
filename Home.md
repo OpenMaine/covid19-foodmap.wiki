@@ -17,5 +17,5 @@ The Food Map Project is a map responding to organizer needs for a local mutual a
 New here? Join our Slack channel on Open Maine Slack (see above for joining info) and come introduce yourself. We welcome new ideas for enhancements and always need help with documentation!
 
 ### Who Can I ask for help?
-Project Manager: Jenna Shue > jenna.k.shue@gmail.com
-Development Questions: Jon Janelle > jonjanelle1@gmail.com
+* Project Manager: Jenna Shue > jenna.k.shue@gmail.com
+* Development Questions: Jon Janelle > jonjanelle1@gmail.com
