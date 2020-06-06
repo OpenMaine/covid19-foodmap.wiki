@@ -78,3 +78,17 @@ export default class GeoPoint {
 ## Design Patterns
 The following diagram is a high-level overview of the core structure of the map page.
 ![Map design overview](https://github.com/OpenMaine/covid19-foodmap/blob/master/images/MapHighLevelOverview.PNG)
+
+#### map.html
+This file is responsible for:
+1. The page HTML and HandleBars templates
+1. Importing CSS and JavaScript files
+1. Instantiating a PantryMapController
+1. Google tracking initialization
+
+It should never contain:
+1. JavaScript beyond instantiating its controller
+1. Inline CSS styles  
+
+
+#### PantryMapController
