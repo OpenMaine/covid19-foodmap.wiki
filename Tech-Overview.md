@@ -46,7 +46,7 @@ export default class GeoPoint {
 ```
 * Use descriptive variable names. An array containing food pantry data would be better named 'foodPantryData' than 'data'. Don't worry about long names - capturing the intent of a variable is the focus.
 
-* Class methods and variables that begin with an underscore (i.e. _setLegend, _dataService) are private and should only be used within their declaring class. All other methods and variables are public.
+* Class methods and variables that begin with an underscore (i.e. _setLegend, _dataService) are private and should only be used within their declaring class. Always mark variables and methods as private unless they actually need to be accessed outside of the class. 
 
 ## CSS Style Guidelines
 * Do not use inline styles. All styles must be in a dedicated stylesheet.
