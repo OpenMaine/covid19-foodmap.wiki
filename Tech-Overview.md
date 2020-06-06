@@ -10,6 +10,7 @@ The current codebase does not yet strictly adhere to these guidelines, but we ar
 * HandlebarsJS is used for HTML templating (https://handlebarsjs.com/). All extensions methods for Handlebars must be placed in extensions/handlebarsHelpers
 * Select2 adds autocompletion and improved styling to selection inputs (https://select2.org/).
 * Asynchronous network operations use JQuery's Deferred API (https://api.jquery.com/jQuery.Deferred/). Conceptually this API is rooted in the pattern of Promises https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises
+* Python 3 is preferred for general scripting needs. Current uses include data scraping and one-time address geocoding 
 
 ## JavaScript Coding Conventions
 * Variable and file names are camelCased
@@ -55,6 +56,12 @@ export default class GeoPoint {
 * Each HTML page should have its own stylesheet. The shared stylesheet is only used for styles actively used by multiple HTML pages. 
 * CSS values that are applied to multiple selectors should be defined by custom properties (https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties). Custom properties are defined in the :root pseudo-element of the stylesheet.
 * Classes and identifiers should use lowercase alphanumeric characters. Multi-word names are hyphen-separated.
+
+## Scripting Guidelines
+* Python 3 is strongly encouraged
+* [Requests](https://requests.readthedocs.io/en/master/) is the preferred HTTP library
+* [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) is recommended for basic HTML parsing needs during web scraping. If speed is a concern, or if you'd just rather not use BeautifulSoup4, then [lxml](https://lxml.de/) is a powerful html/xml parsing alternative. [Selenium](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4-j~WPnaNxVq43GDX~3Te4Hg) can be used for more complex DOM manipulation needs
+* Put all scripts in the project's 'scripts' directory
 
 ## Architectural Patterns
 Under construction...
