@@ -11,6 +11,15 @@ You can report errors, omissions, and other suggestions for how to improve this 
 
 ## JavaScript Coding Conventions
 * Variable and file names are camelCased
+```javascript
+// Correctly variable declaration style
+const goodStyle = 1; 
+
+// Incorrect naming styles
+const badstyle = 2; 
+const bad_style = 3;
+const BadStyle2 = 4;
+```
 * Class names are PascalCased
 * Only one class should be declared per file
 * Use descriptive variable names. An array containing food pantry data would be better named 'foodPantryData' than 'data'. Don't worry about long names - capturing the intent of a variable is the focus.
