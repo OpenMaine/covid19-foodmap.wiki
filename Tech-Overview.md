@@ -4,6 +4,13 @@ You can report errors, omissions, and other suggestions for how to improve this 
 
 The current codebase does not yet strictly adhere to these guidelines, but we are working to change this! Also keep in mind that while style and pattern guidelines should be followed to the greatest extent possible there may be specific situations in which exceptions are warranted. If you think you've found an exception, please post to our Slack channel to start a discussion. 
 
+Contents
+1. [Tech stack and libraries](#tech-stack)
+1. [JavaScript guidelines](#javascript-guidelines)
+1. [CSS guidelines](#css-guidelines)
+1. [Python scripting guidelines](#python-scripting-guidelines)
+1. [Design patterns](#design-patterns)
+
 ## Tech Stack
 * [JQuery3](https://blog.jquery.com/) manages HTML DOM interactions 
 * [Leaflet](https://leafletjs.com/) should be used for mapping
@@ -14,7 +21,7 @@ The current codebase does not yet strictly adhere to these guidelines, but we ar
 * Asynchronous network operations use [JQuery's Deferred API](https://api.jquery.com/jQuery.Deferred/). Conceptually this API is rooted in the pattern of [Promises](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises)
 * [Python 3](https://www.python.org/downloads/) is preferred for general scripting needs. Current uses include data scraping and one-time address geocoding 
 
-## JavaScript Coding Conventions
+## JavaScript guidelines
 * Variable and file names are camelCased
 ```javascript
 // Correct variable name style
@@ -55,18 +62,18 @@ export default class GeoPoint {
 
 * Generally follow the [W3C JavaScript best practices](https://www.w3.org/wiki/JavaScript_best_practices)
 
-## CSS Style Guidelines
+## CSS guidelines
 * Do not use inline styles. All styles must be in a dedicated stylesheet.
 * Each HTML page should have its own stylesheet. The shared stylesheet is only used for styles actively used by multiple HTML pages. 
 * CSS values that are applied to multiple selectors should be defined by [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties). Custom properties are defined in the :root pseudo-element of the stylesheet.
 * Classes and identifiers should use lowercase alphanumeric characters. Multi-word names are hyphen-separated.
 
-## Python Scripting Guidelines
+## Python scripting guidelines
 * Python 3 is strongly encouraged
 * [Requests](https://requests.readthedocs.io/en/master/) is the preferred HTTP library
 * [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) is recommended for basic HTML parsing needs during web scraping. If speed is a concern, or if you'd rather not use BeautifulSoup4, then [lxml](https://lxml.de/) is a powerful html/xml parsing alternative. 
 * [Selenium](https://selenium-python.readthedocs.io/) can be used for more complex DOM manipulation needs
 * Put all scripts in the project's 'scripts' directory
 
-## Architectural Patterns
+## Design Patterns
 Under construction...
