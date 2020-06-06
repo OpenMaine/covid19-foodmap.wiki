@@ -79,7 +79,7 @@ export default class GeoPoint {
 The following diagram is a high-level overview of the core structure of the map page.
 ![Map design overview](https://github.com/OpenMaine/covid19-foodmap/blob/master/images/MapHighLevelOverview.PNG)
 
-#### map.html
+### Map.html
 This file is responsible for:
 1. The page HTML and HandleBars templates
 1. Importing CSS and JavaScript files
@@ -91,4 +91,4 @@ It should never contain:
 1. Inline CSS styles  
 
 
-#### PantryMapController
+### PantryMapController
