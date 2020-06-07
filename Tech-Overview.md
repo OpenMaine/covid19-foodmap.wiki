@@ -29,9 +29,9 @@ The current codebase does not yet strictly adhere to these guidelines, but we ar
 ## Guiding Principles
 1. Use an object-oriented design
 1. Simple is better. Don't worry about optimization unless there is an obvious problem
-1. Don't repeat yourself. If you're about to copy-and-paste, then you likely need to create a new function
+1. Don't repeat yourself. If you're about to copy-and-paste, then you likely need a new function
 1. Remember that other people need to read your work
-1. Be consistent about style, naming, and organizational conventions
+1. Be consistent about style, naming, organizational, and formatting conventions
 
 ## JavaScript guidelines
 * Variable and file names are camelCased
@@ -133,4 +133,8 @@ A PantryMapController is the entry point to the program logic.
 1. Adding a legend
 1. Controlling the zoom position and magnitude
 1. Setting base map options
+
+**Things to avoid:** 
+1. Anything that isn't directly related to initializing or updating the state of the map 
+1. Application-specific logic. This is intended to be a generic component
  
