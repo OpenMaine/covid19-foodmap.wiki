@@ -12,11 +12,11 @@ You can [join here](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4
 1. [CSS guidelines](#css-guidelines)
 1. [Python scripting guidelines](#python-scripting-guidelines)
 1. [Map page design](#map-page-design)
-  *[Map.html](#map.html)
-  *[PantryMapController](#pantrymapcontroller)
-  *[PantryDataService](#pantrydataservice)
-  *[PantryInputHandler](#pantryinputhandler)
-  *[DefaultMap](#defaultmap)
+  1. [Map.html](#map.html)
+  1. [PantryMapController](#pantrymapcontroller)
+  1. [PantryDataService](#pantrydataservice)
+  1. [PantryInputHandler](#pantryinputhandler)
+  1. [DefaultMap](#defaultmap)
 
 #### Disclaimer
 The current codebase does not yet strictly adhere to these guidelines, but we are working to change this! Also keep in mind that while style and pattern guidelines should be followed to the greatest extent possible there may be specific situations in which exceptions are warranted. If you think you've found an exception, please post to our Slack channel to start a discussion. 
