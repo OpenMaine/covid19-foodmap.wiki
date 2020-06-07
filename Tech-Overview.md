@@ -118,3 +118,17 @@ Things to avoid:
 Responsibilities: 
 1. Making API calls to retrieve city selection options, food pantry data, and school meal site data
 1. Instantiating [FoodResource](https://github.com/OpenMaine/covid19-foodmap/blob/master/js/map/foodResource.js) objects using the results of API calls. 
+
+Things to avoid: 
+1. Public functions that don't return JQuery Deferred objects
+1. Everything except fetching data, mapping it to the desired format, and returning the result
+
+
+### DefaultMap
+Responsibilities: 
+1. Controlling the behavior of a Leaflet map using a default configuration
+1. Adding and removing map markers
+1. Adding a legend
+1. Controlling the zoom position and magnitude
+1. Setting base map options
+ 
