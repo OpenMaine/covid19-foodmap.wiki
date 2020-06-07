@@ -89,42 +89,42 @@ The following diagram is a high-level overview of the core structure of the map 
 ![Map design overview](https://github.com/OpenMaine/covid19-foodmap/blob/master/images/MapHighLevelOverview.PNG)
 
 ### Map.html
-** Responsibilities: **
+**Responsibilities:**
 1. The page HTML and HandleBars templates
 1. Importing CSS and JavaScript files
 1. Instantiating a PantryMapController
 1. Google tracking initialization
 
-** Things to avoid: **
+**Things to avoid:**
 1. JavaScript beyond instantiating its controller and Google tracking
 1. Inline CSS styles  
 
 ### PantryMapController
 A PantryMapController is the entry point to the program logic.
 
-** Responsibilities: ** 
+**Responsibilities:** 
 1. Initializing a PantryDataService, PantryInputController, and DefaultMap
 1. Providing content for its DefaultMap's legend and map markers
 1. Using the PantryDataService to fetch API data
 1. Responding to requests from the PantryInputHandler to refresh results after user input
 1. Applying filters to the data 
 
-Things to avoid:
+**Things to avoid:**
 1. Reacting to DOM events - his is handled by a PantryInputHandler
 1. Direct API calls - all HTTP calls should be performed via a PantryDataService
 
 ### PantryDataService
-** Responsibilities: **
+**Responsibilities:**
 1. Making API calls to retrieve city selection options, food pantry data, and school meal site data
 1. Instantiating [FoodResource](https://github.com/OpenMaine/covid19-foodmap/blob/master/js/map/foodResource.js) objects using the results of API calls. 
 
-** Things to avoid: ** 
+**Things to avoid:** 
 1. Public functions that don't return JQuery Deferred objects
 1. Everything except fetching data, mapping it to the desired format, and returning the result
 
 
 ### DefaultMap
-** Responsibilities: **
+**Responsibilities:**
 1. Controlling the behavior of a Leaflet map using a default configuration
 1. Adding and removing map markers
 1. Adding a legend
