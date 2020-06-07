@@ -11,7 +11,12 @@ You can [join here](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4
 1. [JavaScript guidelines](#javascript-guidelines)
 1. [CSS guidelines](#css-guidelines)
 1. [Python scripting guidelines](#python-scripting-guidelines)
-1. [Design patterns](#design-patterns)
+1. [Map page design](#map-page-design)
+  *[Map.html](#map.html)
+  *[PantryMapController](#pantrymapcontroller)
+  *[PantryDataService](#pantrydataservice)
+  *[PantryInputHandler](#pantryinputhandler)
+  *[DefaultMap](#defaultmap)
 
 #### Disclaimer
 The current codebase does not yet strictly adhere to these guidelines, but we are working to change this! Also keep in mind that while style and pattern guidelines should be followed to the greatest extent possible there may be specific situations in which exceptions are warranted. If you think you've found an exception, please post to our Slack channel to start a discussion. 
@@ -87,7 +92,7 @@ export default class GeoPoint {
 * [Selenium](https://selenium-python.readthedocs.io/) can be used for more complex DOM manipulation needs
 * Put all scripts in the project's 'scripts' directory
 
-## Design Patterns
+## Map page design
 The following diagram is a high-level overview of the map page. A brief discussion of each component follows
 ![Map design overview](https://github.com/OpenMaine/covid19-foodmap/blob/master/images/MapHighLevelOverview.PNG)
 
