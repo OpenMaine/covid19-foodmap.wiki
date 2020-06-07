@@ -2,14 +2,17 @@ This page provides an overview of the tech stack, patterns, and coding covention
 
 You can report errors, omissions, and other suggestions for how to improve this document to our [#p-covid19](https://openmaine.slack.com/archives/CVAJG3S8M) Slack channel. Need an invite to the Open Maine Slack? You can [join here](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4-j~WPnaNxVq43GDX~3Te4Hg). 
 
-The current codebase does not yet strictly adhere to these guidelines, but we are working to change this! Also keep in mind that while style and pattern guidelines should be followed to the greatest extent possible there may be specific situations in which exceptions are warranted. If you think you've found an exception, please post to our Slack channel to start a discussion. 
-
 #### Contents
 1. [Tech stack and libraries](#tech-stack)
 1. [JavaScript guidelines](#javascript-guidelines)
 1. [CSS guidelines](#css-guidelines)
 1. [Python scripting guidelines](#python-scripting-guidelines)
 1. [Design patterns](#design-patterns)
+
+#### Disclaimer
+The current codebase does not yet strictly adhere to these guidelines, but we are working to change this! Also keep in mind that while style and pattern guidelines should be followed to the greatest extent possible there may be specific situations in which exceptions are warranted. If you think you've found an exception, please post to our Slack channel to start a discussion. 
+
+
 
 ## Tech Stack
 * [JQuery3](https://blog.jquery.com/) manages HTML DOM interactions 
