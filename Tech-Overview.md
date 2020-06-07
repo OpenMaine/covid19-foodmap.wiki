@@ -25,10 +25,10 @@ The current codebase does not yet strictly adhere to these guidelines, but we ar
 
 ## Guiding Principles
 1. Use an object-oriented design
-1. Simple is better
+1. Simple is better. Don't worry about optimization unless there is an obvious problem
 1. Don't repeat yourself. If you're about to copy-and-paste, then you likely need to create a new function
 1. Remember that other people need to read your work
-1. Don't worry about optimization unless there is an obvious performance problem
+1. Be consistent about style, naming, and organizational conventions
 
 ## JavaScript guidelines
 * Variable and file names are camelCased
@@ -89,22 +89,32 @@ The following diagram is a high-level overview of the core structure of the map 
 ![Map design overview](https://github.com/OpenMaine/covid19-foodmap/blob/master/images/MapHighLevelOverview.PNG)
 
 ### Map.html
-This file is responsible for:
+Responsibilities:
 1. The page HTML and HandleBars templates
 1. Importing CSS and JavaScript files
 1. Instantiating a PantryMapController
 1. Google tracking initialization
 
-It should never contain:
+Things to avoid:
 1. JavaScript beyond instantiating its controller and Google tracking
 1. Inline CSS styles  
 
 
 ### PantryMapController
 A PantryMapController is the entry point to the program logic.
-It is responsible for: 
+
+Responsibilities: 
 1. Initializing a PantryDataService, PantryInputController, and DefaultMap
 1. Providing content for its DefaultMap's legend and map markers
 1. Using the PantryDataService to fetch API data
 1. Responding to requests from the PantryInputHandler to refresh results after user input
 1. Applying filters to the data 
+
+Things to avoid:
+1. Reacting to DOM events - his is handled by a PantryInputHandler
+1. Direct API calls - all HTTP calls should be performed via a PantryDataService
+
+### PantryDataService
+Responsibilities: 
+1. Making API calls to retrieve city selection options, food pantry data, and school meal site data
+1. Instantiating [FoodResource](https://github.com/OpenMaine/covid19-foodmap/blob/master/js/map/foodResource.js) objects using the results of API calls. 
