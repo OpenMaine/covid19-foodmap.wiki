@@ -9,7 +9,7 @@ In a nutshell the goal is to provide an easy and accurate tool for people in nee
 The Food Map Project began as a response to the needs of a the local mutual aid group MainersTogether. Organizers speak daily with people who need assistance accessing food support and hunger relief services. The existing maps and locations for food pantries and pickups were not up to date; we are working with them to create an easily searchable map that organizers and the public can access. We are now collaborating with both MainersTogether and the Good Shepherd Food Bank on data collection and maintenance.
 
 ### What Technologies, Techniques & Frameworks Does It Use?
-Please see our tech overview wiki at https://github.com/OpenMaine/covid19-foodmap/wiki/Tech-Overview
+Please see our [tech overview wiki](https://github.com/OpenMaine/covid19-foodmap/wiki/Tech-Overview)
 
 ### I Want to Contribute!
 New here? Join our Slack channel on Open Maine Slack (see above for joining info) and come introduce yourself. We welcome new ideas for enhancements and always need help with documentation!
