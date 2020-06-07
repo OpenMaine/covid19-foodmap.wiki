@@ -152,4 +152,3 @@ A PantryMapController is the entry point to the program logic.
 **Things to avoid:** 
 1. Anything that isn't directly related to initializing or updating the state of the map 
 1. Application-specific logic. This is intended to be a generic component
- 
