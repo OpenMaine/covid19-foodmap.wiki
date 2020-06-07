@@ -4,6 +4,7 @@ You can report errors, omissions, and other suggestions for how to improve this 
 
 #### Contents
 1. [Tech stack and libraries](#tech-stack)
+1. [Guiding principles](#guiding-principles)
 1. [JavaScript guidelines](#javascript-guidelines)
 1. [CSS guidelines](#css-guidelines)
 1. [Python scripting guidelines](#python-scripting-guidelines)
@@ -11,8 +12,6 @@ You can report errors, omissions, and other suggestions for how to improve this 
 
 #### Disclaimer
 The current codebase does not yet strictly adhere to these guidelines, but we are working to change this! Also keep in mind that while style and pattern guidelines should be followed to the greatest extent possible there may be specific situations in which exceptions are warranted. If you think you've found an exception, please post to our Slack channel to start a discussion. 
-
-
 
 ## Tech Stack
 * [JQuery3](https://blog.jquery.com/) manages HTML DOM interactions 
@@ -23,6 +22,13 @@ The current codebase does not yet strictly adhere to these guidelines, but we ar
 * [Select2](https://select2.org/) adds autocompletion and improved styling to selection inputs.
 * Asynchronous network operations use [JQuery's Deferred API](https://api.jquery.com/jQuery.Deferred/). Conceptually this API is rooted in the pattern of [Promises](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises)
 * [Python 3](https://www.python.org/downloads/) is preferred for general scripting needs. Current uses include data scraping and one-time address geocoding 
+
+## Guiding Principles
+1. Use an object-oriented design
+1. Simple is better
+1. Don't repeat yourself. If you're about to copy-and-paste, then you likely need to create a new function
+1. Remember that other people need to read your work
+1. Don't worry about optimization unless there is an obvious performance problem
 
 ## JavaScript guidelines
 * Variable and file names are camelCased
