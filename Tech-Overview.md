@@ -12,7 +12,7 @@ You can [join here](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4
 1. [CSS guidelines](#css-guidelines)
 1. [Python scripting guidelines](#python-scripting-guidelines)
 1. [Map page design](#map-page-design)
-    1. [Map.html](#map.html)
+    1. [Map.html](#maphtml)
     1. [PantryMapController](#pantrymapcontroller)
     1. [PantryDataService](#pantrydataservice)
     1. [PantryInputHandler](#pantryinputhandler)
