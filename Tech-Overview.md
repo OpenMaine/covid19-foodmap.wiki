@@ -125,6 +125,16 @@ A PantryMapController is the entry point to the program logic.
 1. Public functions that don't return JQuery Deferred objects
 1. Everything except fetching data, mapping it to the desired format, and returning the result
 
+### PantryInputHandler 
+**Responsibilities:**
+1. Starting the PantryMapController
+1. Responding to filter changes and communicating them to its PantryMapController
+1. Detecting window resizing and handling the transition between desktop and mobile views
+1. Handlers for the buttons on the navigation bar
+
+**Things to avoid:**
+1. Data filtering. A PantryInputHandler recieves filter change events, but filter application should happen in the PantryMapController
+1. Direct map interactions. The PantryMapController is responsible for this
 
 ### DefaultMap
 **Responsibilities:**
